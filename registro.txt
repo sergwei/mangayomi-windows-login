@@ -1,0 +1,400 @@
+[        ]   Touching "screen_retriever_windows_plugin.dir\Release\screen_r.027702A5.tlog\unsuccessfulbuild".
+[  +26 ms] CustomBuild:
+[        ]   Building Custom Rule D:/a/mangayomi-windows-login/mangayomi-windows-login/app/windows/flutter/ephemeral/.plugin_symlinks/screen_retriever_windows/windows/CMakeLists.txt
+[  +37 ms] ClCompile:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\CL.exe /c /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\cpp_client_wrapper\include" /nologo /W4 /WX /diagnostics:column /O2 /Ob2 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D NDEBUG /D _HAS_EXCEPTIONS=0 /D _SILENCE_EXPERIMENTAL_COROUTINE_DEPRECATION_WARNINGS /D FLUTTER_PLUGIN_IMPL /D _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Release\"" /D screen_retriever_windows_plugin_EXPORTS /EHsc /MD /GR /std:c++17 /Fo"screen_retriever_windows_plugin.dir\Release\\" /Fd"screen_retriever_windows_plugin.dir\Release\vc145.pdb" /external:W4 /TP /wd4100 /wd4819 /errorReport:queue  /utf-8 "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\screen_retriever_windows\windows\screen_retriever_windows_plugin_c_api.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\screen_retriever_windows\windows\screen_retriever_windows_plugin.cpp"
+[  +35 ms]   screen_retriever_windows_plugin_c_api.cpp
+[ +993 ms]   screen_retriever_windows_plugin.cpp
+[+1655 ms]   Generating Code...
+[+1830 ms] Link:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\link.exe /OUT:"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\screen_retriever_windows\Release\screen_retriever_windows_plugin.dll" /INCREMENTAL:NO /NOLOGO ..\..\flutter\Release\flutter_wrapper_plugin.lib "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/screen_retriever_windows/Release/screen_retriever_windows_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/screen_retriever_windows/Release/screen_retriever_windows_plugin.lib" /MACHINE:X64  /machine:x64 /DLL screen_retriever_windows_plugin.dir\Release\screen_retriever_windows_plugin_c_api.obj
+[        ]   screen_retriever_windows_plugin.dir\Release\screen_retriever_windows_plugin.obj
+[  +61 ms]      Creating library D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/screen_retriever_windows/Release/screen_retriever_windows_plugin.lib and object D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/screen_retriever_windows/Release/screen_retriever_windows_plugin.exp
+[  +71 ms]   screen_retriever_windows_plugin.vcxproj -> D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\screen_retriever_windows\Release\screen_retriever_windows_plugin.dll
+[   +6 ms] FinalizeBuildStatus:
+[        ]   Deleting file "screen_retriever_windows_plugin.dir\Release\screen_r.027702A5.tlog\unsuccessfulbuild".
+[        ]   Touching "screen_retriever_windows_plugin.dir\Release\screen_r.027702A5.tlog\screen_retriever_windows_plugin.lastbuildstate".
+[        ] Done Building Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\screen_retriever_windows\screen_retriever_windows_plugin.vcxproj" (default targets).
+[  +23 ms] Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\mangayomi.vcxproj" (23) is building "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\share_plus\share_plus_plugin.vcxproj" (28) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\share_plus\Release\".
+[        ]   Creating directory "share_plus_plugin.dir\Release\share_pl.2AAC855B.tlog\".
+[   +1 ms] InitializeBuildStatus:
+[        ]   Creating "share_plus_plugin.dir\Release\share_pl.2AAC855B.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "share_plus_plugin.dir\Release\share_pl.2AAC855B.tlog\unsuccessfulbuild".
+[  +25 ms] CustomBuild:
+[        ]   Building Custom Rule D:/a/mangayomi-windows-login/mangayomi-windows-login/app/windows/flutter/ephemeral/.plugin_symlinks/share_plus/windows/CMakeLists.txt
+[  +40 ms] ClCompile:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\CL.exe /c /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\cpp_client_wrapper\include" /nologo /W4 /WX /diagnostics:column /O2 /Ob2 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D NDEBUG /D _HAS_EXCEPTIONS=0 /D _SILENCE_EXPERIMENTAL_COROUTINE_DEPRECATION_WARNINGS /D FLUTTER_PLUGIN_IMPL /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Release\"" /D share_plus_plugin_EXPORTS /EHsc /MD /GR /std:c++17 /Fo"share_plus_plugin.dir\Release\\" /Fd"share_plus_plugin.dir\Release\vc145.pdb" /external:W4 /TP /wd4100 /wd4819 /errorReport:queue  /utf-8 "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\share_plus\windows\share_plus_plugin_c_api.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\share_plus\windows\share_plus_plugin.cpp"
+[  +35 ms]   share_plus_plugin_c_api.cpp
+[+2949 ms]   share_plus_plugin.cpp
+[+3557 ms]   Generating Code...
+[+2020 ms] Link:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\link.exe /OUT:"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\share_plus\Release\share_plus_plugin.dll" /INCREMENTAL:NO /NOLOGO ..\..\flutter\Release\flutter_wrapper_plugin.lib "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/share_plus/Release/share_plus_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/share_plus/Release/share_plus_plugin.lib" /MACHINE:X64  /machine:x64 /DLL share_plus_plugin.dir\Release\share_plus_plugin_c_api.obj
+[        ]   share_plus_plugin.dir\Release\share_plus_plugin.obj
+[  +88 ms]      Creating library D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/share_plus/Release/share_plus_plugin.lib and object D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/share_plus/Release/share_plus_plugin.exp
+[  +84 ms]   share_plus_plugin.vcxproj -> D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\share_plus\Release\share_plus_plugin.dll
+[   +6 ms] FinalizeBuildStatus:
+[        ]   Deleting file "share_plus_plugin.dir\Release\share_pl.2AAC855B.tlog\unsuccessfulbuild".
+[        ]   Touching "share_plus_plugin.dir\Release\share_pl.2AAC855B.tlog\share_plus_plugin.lastbuildstate".
+[        ] Done Building Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\share_plus\share_plus_plugin.vcxproj" (default targets).
+[  +29 ms] Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\mangayomi.vcxproj" (23) is building "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\url_launcher_windows\url_launcher_windows_plugin.vcxproj" (29) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\url_launcher_windows\Release\".
+[        ]   Creating directory "url_launcher_windows_plugin.dir\Release\url_laun.EE8E0500.tlog\".
+[   +1 ms] InitializeBuildStatus:
+[        ]   Creating "url_launcher_windows_plugin.dir\Release\url_laun.EE8E0500.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "url_launcher_windows_plugin.dir\Release\url_laun.EE8E0500.tlog\unsuccessfulbuild".
+[  +26 ms] CustomBuild:
+[        ]   Building Custom Rule D:/a/mangayomi-windows-login/mangayomi-windows-login/app/windows/flutter/ephemeral/.plugin_symlinks/url_launcher_windows/windows/CMakeLists.txt
+[  +38 ms] ClCompile:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\CL.exe /c /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\cpp_client_wrapper\include" /nologo /W4 /WX /diagnostics:column /O2 /Ob2 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D NDEBUG /D _HAS_EXCEPTIONS=0 /D _SILENCE_EXPERIMENTAL_COROUTINE_DEPRECATION_WARNINGS /D FLUTTER_PLUGIN_IMPL /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Release\"" /D url_launcher_windows_plugin_EXPORTS /EHsc /MD /GR /std:c++17 /Fo"url_launcher_windows_plugin.dir\Release\\" /Fd"url_launcher_windows_plugin.dir\Release\vc145.pdb" /external:W4 /TP /wd4100 /wd4819 /errorReport:queue  /utf-8 "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\url_launcher_windows.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\messages.g.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\system_apis.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\url_launcher_plugin.cpp"
+[  +35 ms]   url_launcher_windows.cpp
+[+1275 ms]   messages.g.cpp
+[+1150 ms]   system_apis.cpp
+[ +341 ms]   url_launcher_plugin.cpp
+[+1352 ms]   Generating Code...
+[+2135 ms] Link:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\link.exe /OUT:"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\url_launcher_windows\Release\url_launcher_windows_plugin.dll" /INCREMENTAL:NO /NOLOGO ..\..\flutter\Release\flutter_wrapper_plugin.lib shlwapi.lib "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/url_launcher_windows/Release/url_launcher_windows_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/url_launcher_windows/Release/url_launcher_windows_plugin.lib" /MACHINE:X64  /machine:x64 /DLL url_launcher_windows_plugin.dir\Release\url_launcher_windows.obj
+[        ]   url_launcher_windows_plugin.dir\Release\messages.g.obj
+[        ]   url_launcher_windows_plugin.dir\Release\system_apis.obj
+[        ]   url_launcher_windows_plugin.dir\Release\url_launcher_plugin.obj
+[  +67 ms]      Creating library D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/url_launcher_windows/Release/url_launcher_windows_plugin.lib and object D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/url_launcher_windows/Release/url_launcher_windows_plugin.exp
+[  +77 ms]   url_launcher_windows_plugin.vcxproj -> D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\url_launcher_windows\Release\url_launcher_windows_plugin.dll
+[   +8 ms] FinalizeBuildStatus:
+[        ]   Deleting file "url_launcher_windows_plugin.dir\Release\url_laun.EE8E0500.tlog\unsuccessfulbuild".
+[        ]   Touching "url_launcher_windows_plugin.dir\Release\url_laun.EE8E0500.tlog\url_launcher_windows_plugin.lastbuildstate".
+[        ] Done Building Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\url_launcher_windows\url_launcher_windows_plugin.vcxproj" (default targets).
+[  +24 ms] Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\mangayomi.vcxproj" (23) is building "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\volume_controller\volume_controller_plugin.vcxproj" (30) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\volume_controller\Release\".
+[        ]   Creating directory "volume_controller_plugin.dir\Release\volume_c.B0C38CDB.tlog\".
+[   +1 ms] InitializeBuildStatus:
+[        ]   Creating "volume_controller_plugin.dir\Release\volume_c.B0C38CDB.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "volume_controller_plugin.dir\Release\volume_c.B0C38CDB.tlog\unsuccessfulbuild".
+[  +26 ms] CustomBuild:
+[        ]   Building Custom Rule D:/a/mangayomi-windows-login/mangayomi-windows-login/app/windows/flutter/ephemeral/.plugin_symlinks/volume_controller/windows/CMakeLists.txt
+[  +39 ms] ClCompile:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\CL.exe /c /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\cpp_client_wrapper\include" /nologo /W4 /WX /diagnostics:column /O2 /Ob2 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D NDEBUG /D _HAS_EXCEPTIONS=0 /D _SILENCE_EXPERIMENTAL_COROUTINE_DEPRECATION_WARNINGS /D FLUTTER_PLUGIN_IMPL /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Release\"" /D volume_controller_plugin_EXPORTS /EHsc /MD /GR /std:c++17 /Fo"volume_controller_plugin.dir\Release\\" /Fd"volume_controller_plugin.dir\Release\vc145.pdb" /external:W4 /TP /wd4100 /wd4819 /errorReport:queue  /utf-8 "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\volume_controller\windows\volume_controller_plugin_c_api.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\volume_controller\windows\volume_controller_plugin.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\volume_controller\windows\include\volume_controller\helper.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\volume_controller\windows\include\volume_controller\volume_controller.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\volume_controller\windows\include\volume_controller\volume_listener.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\volume_controller\windows\include\volume_controller\volume_stream_handler.cpp"
+[  +36 ms]   volume_controller_plugin_c_api.cpp
+[+1355 ms]   volume_controller_plugin.cpp
+[+1350 ms]   helper.cpp
+[ +505 ms]   volume_controller.cpp
+[ +904 ms]   volume_listener.cpp
+[ +885 ms]   volume_stream_handler.cpp
+[+1185 ms]   Generating Code...
+[+1272 ms] Link:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\link.exe /OUT:"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\volume_controller\Release\volume_controller_plugin.dll" /INCREMENTAL:NO /NOLOGO ..\..\flutter\Release\flutter_wrapper_plugin.lib "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/volume_controller/Release/volume_controller_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/volume_controller/Release/volume_controller_plugin.lib" /MACHINE:X64  /machine:x64 /DLL volume_controller_plugin.dir\Release\volume_controller_plugin_c_api.obj
+[        ]   volume_controller_plugin.dir\Release\volume_controller_plugin.obj
+[        ]   volume_controller_plugin.dir\Release\helper.obj
+[        ]   volume_controller_plugin.dir\Release\volume_controller.obj
+[        ]   volume_controller_plugin.dir\Release\volume_listener.obj
+[        ]   volume_controller_plugin.dir\Release\volume_stream_handler.obj
+[  +64 ms]      Creating library D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/volume_controller/Release/volume_controller_plugin.lib and object D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/volume_controller/Release/volume_controller_plugin.exp
+[  +79 ms]   volume_controller_plugin.vcxproj -> D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\volume_controller\Release\volume_controller_plugin.dll
+[   +6 ms] FinalizeBuildStatus:
+[        ]   Deleting file "volume_controller_plugin.dir\Release\volume_c.B0C38CDB.tlog\unsuccessfulbuild".
+[        ]   Touching "volume_controller_plugin.dir\Release\volume_c.B0C38CDB.tlog\volume_controller_plugin.lastbuildstate".
+[        ] Done Building Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\volume_controller\volume_controller_plugin.vcxproj" (default targets).
+[  +24 ms] Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\mangayomi.vcxproj" (23) is building "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\window_manager\window_manager_plugin.vcxproj" (31) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\window_manager\Release\".
+[        ]   Creating directory "window_manager_plugin.dir\Release\window_m.9E7F9D48.tlog\".
+[   +1 ms] InitializeBuildStatus:
+[        ]   Creating "window_manager_plugin.dir\Release\window_m.9E7F9D48.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "window_manager_plugin.dir\Release\window_m.9E7F9D48.tlog\unsuccessfulbuild".
+[  +34 ms] CustomBuild:
+[        ]   Building Custom Rule D:/a/mangayomi-windows-login/mangayomi-windows-login/app/windows/flutter/ephemeral/.plugin_symlinks/window_manager/windows/CMakeLists.txt
+[  +42 ms] ClCompile:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\CL.exe /c /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\cpp_client_wrapper\include" /nologo /W4 /WX /diagnostics:column /O2 /Ob2 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D NDEBUG /D _HAS_EXCEPTIONS=0 /D _SILENCE_EXPERIMENTAL_COROUTINE_DEPRECATION_WARNINGS /D FLUTTER_PLUGIN_IMPL /D _SILENCE_CXX17_CODECVT_HEADER_DEPRECATION_WARNING /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Release\"" /D window_manager_plugin_EXPORTS /EHsc /MD /GR /std:c++17 /Fo"window_manager_plugin.dir\Release\\" /Fd"window_manager_plugin.dir\Release\vc145.pdb" /external:W4 /TP /wd4100 /wd4819 /errorReport:queue  /utf-8 "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\window_manager\windows\window_manager.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\window_manager\windows\window_manager_plugin.cpp"
+[  +40 ms]   window_manager.cpp
+[+1562 ms]   window_manager_plugin.cpp
+[+1791 ms]   Generating Code...
+[+2138 ms] Link:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\link.exe /OUT:"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\window_manager\Release\window_manager_plugin.dll" /INCREMENTAL:NO /NOLOGO ..\..\flutter\Release\flutter_wrapper_plugin.lib "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/window_manager/Release/window_manager_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/window_manager/Release/window_manager_plugin.lib" /MACHINE:X64  /machine:x64 /DLL window_manager_plugin.dir\Release\window_manager.obj
+[        ]   window_manager_plugin.dir\Release\window_manager_plugin.obj
+[  +70 ms]      Creating library D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/window_manager/Release/window_manager_plugin.lib and object D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/window_manager/Release/window_manager_plugin.exp
+[  +77 ms]   window_manager_plugin.vcxproj -> D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\window_manager\Release\window_manager_plugin.dll
+[   +6 ms] FinalizeBuildStatus:
+[        ]   Deleting file "window_manager_plugin.dir\Release\window_m.9E7F9D48.tlog\unsuccessfulbuild".
+[        ]   Touching "window_manager_plugin.dir\Release\window_m.9E7F9D48.tlog\window_manager_plugin.lastbuildstate".
+[        ] Done Building Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\window_manager\window_manager_plugin.vcxproj" (default targets).
+[  +38 ms] Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\mangayomi.vcxproj" (23) is building "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\window_to_front\window_to_front_plugin.vcxproj" (32) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\window_to_front\Release\".
+[        ]   Creating directory "window_to_front_plugin.dir\Release\window_t.938238C7.tlog\".
+[   +1 ms] InitializeBuildStatus:
+[        ]   Creating "window_to_front_plugin.dir\Release\window_t.938238C7.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "window_to_front_plugin.dir\Release\window_t.938238C7.tlog\unsuccessfulbuild".
+[  +28 ms] CustomBuild:
+[        ]   Building Custom Rule D:/a/mangayomi-windows-login/mangayomi-windows-login/app/windows/flutter/ephemeral/.plugin_symlinks/window_to_front/windows/CMakeLists.txt
+[  +40 ms] ClCompile:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\CL.exe /c /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\cpp_client_wrapper\include" /nologo /W4 /WX /diagnostics:column /O2 /Ob2 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D NDEBUG /D _HAS_EXCEPTIONS=0 /D _SILENCE_EXPERIMENTAL_COROUTINE_DEPRECATION_WARNINGS /D FLUTTER_PLUGIN_IMPL /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Release\"" /D window_to_front_plugin_EXPORTS /EHsc /MD /GR /std:c++17 /Fo"window_to_front_plugin.dir\Release\\" /Fd"window_to_front_plugin.dir\Release\vc145.pdb" /external:W4 /TP /wd4100 /wd4819 /errorReport:queue  /utf-8 "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\window_to_front\windows\window_to_front_plugin.cpp"
+[  +36 ms]   window_to_front_plugin.cpp
+[+1546 ms] Link:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\link.exe /OUT:"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\window_to_front\Release\window_to_front_plugin.dll" /INCREMENTAL:NO /NOLOGO ..\..\flutter\Release\flutter_wrapper_plugin.lib "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/window_to_front/Release/window_to_front_plugin.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/window_to_front/Release/window_to_front_plugin.lib" /MACHINE:X64  /machine:x64 /DLL window_to_front_plugin.dir\Release\window_to_front_plugin.obj
+[  +60 ms]      Creating library D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/window_to_front/Release/window_to_front_plugin.lib and object D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/plugins/window_to_front/Release/window_to_front_plugin.exp
+[  +73 ms]   window_to_front_plugin.vcxproj -> D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\window_to_front\Release\window_to_front_plugin.dll
+[   +6 ms] FinalizeBuildStatus:
+[        ]   Deleting file "window_to_front_plugin.dir\Release\window_t.938238C7.tlog\unsuccessfulbuild".
+[        ]   Touching "window_to_front_plugin.dir\Release\window_t.938238C7.tlog\window_to_front_plugin.lastbuildstate".
+[        ] Done Building Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\window_to_front\window_to_front_plugin.vcxproj" (default targets).
+[  +41 ms] PrepareForBuild:
+[        ]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\Release\".
+[        ]   Creating directory "mangayomi.dir\Release\mangayomi.tlog\".
+[   +1 ms] InitializeBuildStatus:
+[        ]   Creating "mangayomi.dir\Release\mangayomi.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "mangayomi.dir\Release\mangayomi.tlog\unsuccessfulbuild".
+[  +26 ms] CustomBuild:
+[        ]   Building Custom Rule D:/a/mangayomi-windows-login/mangayomi-windows-login/app/windows/runner/CMakeLists.txt
+[  +73 ms] ComputeStdModulesCompileInputs:
+[        ]   Reading library manifest file 'C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\modules\modules.json' which provides data for library 'microsoft/STL'.
+[        ]   Adding module source 'C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\modules\std.ixx' from library 'microsoft/STL' to be built with this project.
+[        ]   Adding module source 'C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\modules\std.compat.ixx' from library 'microsoft/STL' to be built with this project.
+[   +1 ms] MakeDirsForCl:
+[        ]   Creating directory "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\mangayomi.dir\Release\microsoft\STL".
+[        ] SetModuleDependencies:
+[        ]   Creating directory "mangayomi.dir\Release\mangayomi_MD.tlog\".
+[   +3 ms] ClCompile:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\CL.exe /c /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\cpp_client_wrapper\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\app_links\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\connectivity_plus\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\desktop_webview_window\windows\..\src\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\desktop_webview_window\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_qjs\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_secure_storage_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_tts\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\isar_community_flutter_libs\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\local_auth_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\m_extension_server\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\media_kit_libs_windows_video\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\permission_handler_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\screen_retriever_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\share_plus\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\volume_controller\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\media_kit_video\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\window_manager\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\window_to_front\windows\include" /nologo /W4 /WX /diagnostics:column /O2 /Ob2 /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D NDEBUG /D _HAS_EXCEPTIONS=0 /D _SILENCE_EXPERIMENTAL_COROUTINE_DEPRECATION_WARNINGS /D "FLUTTER_VERSION=\"0.9.97+130\"" /D FLUTTER_VERSION_MAJOR=0 /D FLUTTER_VERSION_MINOR=9 /D FLUTTER_VERSION_PATCH=97 /D FLUTTER_VERSION_BUILD=130 /D NOMINMAX /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Release\"" /EHsc /MD /GR /std:c++20 /Fo"mangayomi.dir\Release\\" /Fd"mangayomi.dir\Release\vc145.pdb" /external:W4 /TP /wd4100 /wd4819 /errorReport:queue  /utf-8 "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\runner\flutter_window.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\runner\main.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\runner\utils.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\runner\win32_window.cpp" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\generated_plugin_registrant.cc"
+[  +37 ms]   flutter_window.cpp
+[+2148 ms]   main.cpp
+[+2110 ms]   utils.cpp
+[+1120 ms]   win32_window.cpp
+[ +979 ms]   generated_plugin_registrant.cc
+[+2102 ms]   Generating Code...
+[ +706 ms] ResourceCompile:
+[        ]   C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\rc.exe /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D NDEBUG /D _HAS_EXCEPTIONS=0 /D _SILENCE_EXPERIMENTAL_COROUTINE_DEPRECATION_WARNINGS /D "FLUTTER_VERSION=\\\"0.9.97+130\\\"" /D FLUTTER_VERSION_MAJOR=0 /D FLUTTER_VERSION_MINOR=9 /D FLUTTER_VERSION_PATCH=97 /D FLUTTER_VERSION_BUILD=130 /D NOMINMAX /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\\\"Release\\\"" /l"0x0409" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\cpp_client_wrapper\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\app_links\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\connectivity_plus\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\desktop_webview_window\windows\..\src\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\desktop_webview_window\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_qjs\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_secure_storage_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_tts\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\isar_community_flutter_libs\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\local_auth_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\m_extension_server\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\media_kit_libs_windows_video\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\permission_handler_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\screen_retriever_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\url_launcher_windows\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\share_plus\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\volume_controller\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\media_kit_video\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\window_manager\windows\include" /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\window_to_front\windows\include" /nologo /fo"mangayomi.dir\Release\Runner.res" "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\runner\Runner.rc" 
+[  +92 ms] Link:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\link.exe /OUT:"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\Release\mangayomi.exe" /INCREMENTAL:NO /NOLOGO ..\flutter\Release\flutter_wrapper_app.lib dwmapi.lib ..\plugins\app_links\Release\app_links_plugin.lib ..\plugins\connectivity_plus\Release\connectivity_plus_plugin.lib ..\plugins\desktop_webview_window\Release\desktop_webview_window_plugin.lib ..\plugins\flutter_inappwebview_windows\Release\flutter_inappwebview_windows_plugin.lib ..\plugins\flutter_qjs\Release\flutter_qjs_plugin.lib ..\plugins\flutter_secure_storage_windows\Release\flutter_secure_storage_windows_plugin.lib ..\plugins\flutter_tts\Release\flutter_tts_plugin.lib ..\plugins\isar_community_flutter_libs\Release\isar_community_flutter_libs_plugin.lib ..\plugins\local_auth_windows\Release\local_auth_windows_plugin.lib ..\plugins\m_extension_server\Release\m_extension_server_plugin.lib ..\plugins\media_kit_libs_windows_video\Release\media_kit_libs_windows_video_plugin.lib ..\plugins\permission_handler_windows\Release\permission_handler_windows_plugin.lib ..\plugins\screen_retriever_windows\Release\screen_retriever_windows_plugin.lib ..\plugins\url_launcher_windows\Release\url_launcher_windows_plugin.lib ..\plugins\share_plus\Release\share_plus_plugin.lib ..\plugins\volume_controller\Release\volume_controller_plugin.lib ..\plugins\media_kit_video\Release\media_kit_video_plugin.lib ..\plugins\window_manager\Release\window_manager_plugin.lib ..\plugins\window_to_front\Release\window_to_front_plugin.lib "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\flutter_windows.dll.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /manifestinput:"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\runner\runner.exe.manifest" /PDB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/mangayomi.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /IMPLIB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/mangayomi.lib" /MACHINE:X64  /machine:x64 mangayomi.dir\Release\Runner.res
+[        ]   mangayomi.dir\Release\flutter_window.obj
+[        ]   mangayomi.dir\Release\main.obj
+[        ]   mangayomi.dir\Release\utils.obj
+[        ]   mangayomi.dir\Release\win32_window.obj
+[        ]   mangayomi.dir\Release\generated_plugin_registrant.obj
+[ +345 ms]   mangayomi.vcxproj -> D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\Release\mangayomi.exe
+[  +10 ms] _CopyOutOfDateSourceItemsToOutputDirectoryAlways:
+[        ]   Copying file from "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\packages\Microsoft.Web.WebView2\build\native\x64\WebView2Loader.dll" to "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\Release\WebView2Loader.dll".
+[   +2 ms] FinalizeBuildStatus:
+[        ]   Deleting file "mangayomi.dir\Release\mangayomi.tlog\unsuccessfulbuild".
+[        ]   Touching "mangayomi.dir\Release\mangayomi.tlog\mangayomi.lastbuildstate".
+[        ] Done Building Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\mangayomi.vcxproj" (default targets).
+[  +27 ms] Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\ALL_BUILD.vcxproj" (3) is building "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\subsampling_scale_image_view.vcxproj" (33) on node 1 (default targets).
+[        ] PrepareForBuild:
+[        ]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\Release\".
+[        ]   Creating directory "subsampling_scale_image_view.dir\Release\subsampl.8BB24859.tlog\".
+[   +1 ms] InitializeBuildStatus:
+[        ]   Creating "subsampling_scale_image_view.dir\Release\subsampl.8BB24859.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "subsampling_scale_image_view.dir\Release\subsampl.8BB24859.tlog\unsuccessfulbuild".
+[  +28 ms] CustomBuild:
+[        ]   Building Custom Rule D:/a/mangayomi-windows-login/mangayomi-windows-login/app/windows/CMakeLists.txt
+[  +44 ms] ClCompile:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\CL.exe /c /I"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\..\lib\ffi" /nologo /W4 /WX /diagnostics:column /O2 /Ob2 /D _WINDLL /D _UNICODE /D UNICODE /D WIN32 /D _WINDOWS /D NDEBUG /D _HAS_EXCEPTIONS=0 /D _SILENCE_EXPERIMENTAL_COROUTINE_DEPRECATION_WARNINGS /D _CRT_SECURE_NO_WARNINGS /D UNICODE /D _UNICODE /D "CMAKE_INTDIR=\"Release\"" /D subsampling_scale_image_view_EXPORTS /EHsc /MD /GR /std:c++17 /Fo"subsampling_scale_image_view.dir\Release\\" /Fd"subsampling_scale_image_view.dir\Release\vc145.pdb" /external:W4 /TP /wd4100 /wd4819 /errorReport:queue  /utf-8 "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\lib\ffi\image_decoder.cpp"
+[  +36 ms]   image_decoder.cpp
+[ +556 ms] Link:
+[        ]   C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\bin\HostX64\x64\link.exe /OUT:"D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\Release\subsampling_scale_image_view.dll" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/Release/subsampling_scale_image_view.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/Release/subsampling_scale_image_view.lib" /MACHINE:X64  /machine:x64 /DLL subsampling_scale_image_view.dir\Release\image_decoder.obj
+[  +43 ms]      Creating library D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/Release/subsampling_scale_image_view.lib and object D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/Release/subsampling_scale_image_view.exp
+[  +62 ms]   subsampling_scale_image_view.vcxproj -> D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\Release\subsampling_scale_image_view.dll
+[   +6 ms] FinalizeBuildStatus:
+[        ]   Deleting file "subsampling_scale_image_view.dir\Release\subsampl.8BB24859.tlog\unsuccessfulbuild".
+[        ]   Touching "subsampling_scale_image_view.dir\Release\subsampl.8BB24859.tlog\subsampling_scale_image_view.lastbuildstate".
+[        ] Done Building Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\subsampling_scale_image_view.vcxproj" (default targets).
+[  +29 ms] PrepareForBuild:
+[        ]   Creating directory "x64\Release\ALL_BUILD\".
+[   +1 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "x64\Release\ALL_BUILD\ALL_BUILD.tlog\".
+[   +1 ms] InitializeBuildStatus:
+[        ]   Creating "x64\Release\ALL_BUILD\ALL_BUILD.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "x64\Release\ALL_BUILD\ALL_BUILD.tlog\unsuccessfulbuild".
+[  +27 ms] CustomBuild:
+[        ]   Building Custom Rule D:/a/mangayomi-windows-login/mangayomi-windows-login/app/windows/CMakeLists.txt
+[  +61 ms] FinalizeBuildStatus:
+[        ]   Deleting file "x64\Release\ALL_BUILD\ALL_BUILD.tlog\unsuccessfulbuild".
+[        ]   Touching "x64\Release\ALL_BUILD\ALL_BUILD.tlog\ALL_BUILD.lastbuildstate".
+[   +1 ms] Done Building Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\ALL_BUILD.vcxproj" (default targets).
+[   +5 ms] PrepareForBuild:
+[        ]   Creating directory "x64\Release\INSTALL\".
+[   +1 ms]   Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+[        ]   Creating directory "x64\Release\INSTALL\INSTALL.tlog\".
+[   +1 ms] InitializeBuildStatus:
+[        ]   Creating "x64\Release\INSTALL\INSTALL.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+[        ]   Touching "x64\Release\INSTALL\INSTALL.tlog\unsuccessfulbuild".
+[  +26 ms] CustomBuild:
+[        ]   1>
+[  +15 ms] PostBuildEvent:
+[        ]   setlocal
+[        ]   "C:\Program Files\Microsoft Visual Studio\18\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DBUILD_TYPE=Release -P cmake_install.cmake
+[        ]   if %errorlevel% neq 0 goto :cmEnd
+[        ]   :cmEnd
+[        ]   endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+[        ]   :cmErrorLevel
+[        ]   exit /b %1
+[        ]   :cmDone
+[        ]   if %errorlevel% neq 0 goto :VCEnd
+[        ]   :VCEnd
+[  +44 ms]   -- Install configuration: "Release"
+[   +4 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/icudtl.dat
+[   +2 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/flutter_windows.dll
+[  +34 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/libmtorrentserver.dll
+[ +839 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/subsampling_scale_image_view.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/app_links_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/connectivity_plus_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/desktop_webview_window_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/flutter_inappwebview_windows_plugin.dll
+[   +2 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/flutter_qjs_plugin.dll
+[   +2 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/flutter_secure_storage_windows_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/flutter_tts_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/isar_community_flutter_libs_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/libisar.dll
+[   +2 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/local_auth_windows_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/m_extension_server_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/media_kit_libs_windows_video_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/libmpv-2.dll
+[ +170 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/d3dcompiler_47.dll
+[   +7 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/libEGL.dll
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/libGLESv2.dll
+[  +12 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/vk_swiftshader.dll
+[   +7 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/vulkan-1.dll
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/zlib.dll
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/permission_handler_windows_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/screen_retriever_windows_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/url_launcher_windows_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/share_plus_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/volume_controller_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/media_kit_video_plugin.dll
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/window_manager_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/window_to_front_plugin.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/flutter_discord_rpc_fork.dll
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/dartjni.dll
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/rust_lib_mangayomi.dll
+[  +24 ms]   -- Up-to-date: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/qjs.dll
+[   +2 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/subsampling_scale_image_view.dll
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/AssetManifest.bin
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/app_icons
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/app_icons/icon-black.png
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/app_icons/icon-red.png
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/app_icons/icon.png
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/app_icons/icon_red_tv.png
+[   +3 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/app_icons/icon_red_tv_2.png
+[   +3 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/app_icons/icon_red_tv_3.png
+[   +2 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/fonts
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/fonts/OpenDyslexic
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/fonts/OpenDyslexic/OpenDyslexic-Bold.otf
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/fonts/OpenDyslexic/OpenDyslexic-Regular.otf
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/mangayomi_mpv.zip
+[   +2 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/trackers_icons
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/trackers_icons/tracker_anilist.webp
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/trackers_icons/tracker_kitsu.webp
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/trackers_icons/tracker_local.png
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/trackers_icons/tracker_mal.webp
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/trackers_icons/tracker_simkl.webp
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/trackers_icons/tracker_trakt.webp
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/assets/transparent.png
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/FontManifest.json
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/fonts
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/NativeAssetsManifest.json
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/NOTICES.Z
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/cupertino_icons
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/cupertino_icons/assets
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/flutter_inappwebview
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/flutter_inappwebview/assets
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/flutter_inappwebview/assets/t_rex_runner
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/flutter_inappwebview/assets/t_rex_runner/t-rex.css
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/flutter_inappwebview/assets/t_rex_runner/t-rex.html
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/flutter_inappwebview_web
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/flutter_inappwebview_web/assets
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/flutter_inappwebview_web/assets/web
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/flutter_inappwebview_web/assets/web/web_support.js
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/font_awesome_flutter
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/font_awesome_flutter/lib
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/font_awesome_flutter/lib/fonts
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/font_awesome_flutter/lib/fonts/Font-Awesome-7-Brands-Regular-400.otf
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/font_awesome_flutter/lib/fonts/Font-Awesome-7-Free-Regular-400.otf
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/font_awesome_flutter/lib/fonts/Font-Awesome-7-Free-Solid-900.otf
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/material_symbols_icons
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/material_symbols_icons/lib
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/material_symbols_icons/lib/fonts
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/material_symbols_icons/lib/fonts/MaterialSymbolsOutlined.ttf
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/material_symbols_icons/lib/fonts/MaterialSymbolsRounded.ttf
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/material_symbols_icons/lib/fonts/MaterialSymbolsSharp.ttf
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/material_ui
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/material_ui/shaders
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/material_ui/shaders/ink_sparkle.frag
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/media_kit
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/media_kit/assets
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/media_kit/assets/web
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/media_kit/assets/web/hls1.4.10.js
+[   +1 ms]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/shiori
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/shiori/assets
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/shiori/assets/fonts
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/shiori/assets/fonts/Figtree
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/shiori/assets/fonts/Figtree/Figtree-Variable.ttf
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/wakelock_plus
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/wakelock_plus/assets
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/packages/wakelock_plus/assets/no_sleep.js
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/shaders
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/shaders/ink_sparkle.frag
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/flutter_assets/shaders/stretch_effect.frag
+[        ]   -- Installing: D:/a/mangayomi-windows-login/mangayomi-windows-login/app/build/windows/x64/runner/Release/data/app.so
+[  +84 ms] FinalizeBuildStatus:
+[        ]   Deleting file "x64\Release\INSTALL\INSTALL.tlog\unsuccessfulbuild".
+[        ]   Touching "x64\Release\INSTALL\INSTALL.tlog\INSTALL.lastbuildstate".
+[   +1 ms] Done Building Project "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\INSTALL.vcxproj" (default targets).
+[   +3 ms] Build succeeded.
+[   +5 ms] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\INSTALL.vcxproj" (default target) (1) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\ALL_BUILD.vcxproj" (default target) (3) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj" (default target) (15) ->
+[        ] (ClCompile target) -> 
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\types\web_resource_response.cpp(54,28): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\packages\Microsoft.Web.WebView2\build\native\include\WebView2EnvironmentOptions.h(215,3): warning C4458: declaration of 'value' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\packages\Microsoft.Web.WebView2\build\native\include\WebView2EnvironmentOptions.h(214,3): warning C4458: declaration of 'value' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\packages\Microsoft.Web.WebView2\build\native\include\WebView2EnvironmentOptions.h(215,3): warning C4458: declaration of 'value' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\packages\Microsoft.Web.WebView2\build\native\include\WebView2EnvironmentOptions.h(214,3): warning C4458: declaration of 'value' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\in_app_webview\in_app_webview.cpp(2656,70): warning C4458: declaration of 'id' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\in_app_webview\in_app_webview.cpp(2662,92): warning C4458: declaration of 'id' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\in_app_webview\in_app_webview.cpp(2668,72): warning C4458: declaration of 'id' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\in_app_webview\in_app_webview.cpp(2691,63): warning C4458: declaration of 'id' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\in_app_webview\in_app_webview.cpp(2697,78): warning C4458: declaration of 'id' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\in_app_webview\in_app_webview.cpp(2703,65): warning C4458: declaration of 'id' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\in_app_webview\in_app_webview.cpp(2726,73): warning C4458: declaration of 'settings' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\in_app_webview\in_app_webview.cpp(2855,66): warning C4458: declaration of 'settings' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ]   D:\a\mangayomi-windows-login\mangayomi-windows-login\app\windows\flutter\ephemeral\.plugin_symlinks\flutter_inappwebview_windows\windows\in_app_webview\in_app_webview.cpp(4139,17): warning C4458: declaration of 'id' hides class member [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_inappwebview_windows\flutter_inappwebview_windows_plugin.vcxproj]
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\INSTALL.vcxproj" (default target) (1) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\ALL_BUILD.vcxproj" (default target) (3) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_qjs\flutter_qjs_plugin.vcxproj" (default target) (16) ->
+[        ]   cl : command line  warning D9025: overriding '/W4' with '/w' [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_qjs\flutter_qjs_plugin.vcxproj]
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\INSTALL.vcxproj" (default target) (1) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\ALL_BUILD.vcxproj" (default target) (3) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_qjs\flutter_qjs_plugin.vcxproj" (default target) (16) ->
+[        ]   cl : command line  warning D9025: overriding '/W4' with '/w' [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\flutter_qjs\flutter_qjs_plugin.vcxproj]
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\INSTALL.vcxproj" (default target) (1) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\ALL_BUILD.vcxproj" (default target) (3) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\local_auth_windows\local_auth_windows_plugin.vcxproj" (default target) (21) ->
+[        ]   cl : command line  warning D9047: option 'await' has been deprecated and will be removed in a future release. [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\local_auth_windows\local_auth_windows_plugin.vcxproj]
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\INSTALL.vcxproj" (default target) (1) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\ALL_BUILD.vcxproj" (default target) (3) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\runner\mangayomi.vcxproj" (default target) (23) ->
+[        ] "D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\permission_handler_windows\permission_handler_windows_plugin.vcxproj" (default target) (26) ->
+[        ]   cl : command line  warning D9047: option 'await' has been deprecated and will be removed in a future release. [D:\a\mangayomi-windows-login\mangayomi-windows-login\app\build\windows\x64\plugins\permission_handler_windows\permission_handler_windows_plugin.vcxproj]
+[        ]     18 Warning(s)
+[        ]     0 Error(s)
+[        ] Time Elapsed 00:16:57.24
+[  +70 ms] Building Windows application... (completed in 1052.3s)
+[   +1 ms] √ Built build\windows\x64\runner\Release\mangayomi.exe
+[        ] "flutter windows" took 1,053,783ms.
+[   +1 ms] Running 2 shutdown hooks
+[        ] Shutdown hooks complete
+[        ] exiting with code 0
