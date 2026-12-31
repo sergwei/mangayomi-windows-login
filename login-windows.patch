@@ -1,0 +1,29 @@
+diff --git a/lib/services/external_browser.dart b/lib/services/external_browser.dart
+index 92387d58..b7b04570 100644
+--- a/lib/services/external_browser.dart
++++ b/lib/services/external_browser.dart
+@@ -230,6 +230,10 @@ class ExternalBrowser {
+       await FlutterWebAuth2.authenticate(
+         url: authUrl,
+         callbackUrlScheme: callbackUrlScheme,
++        // The embedded webview compares only the scheme ("http") against the
++        // whole loopback address, so on Windows it never sees the callback.
++        // The system browser with the loopback server does.
++        options: FlutterWebAuth2Options(useWebview: !Platform.isWindows),
+       ),
+     );
+   }
+diff --git a/pubspec.yaml b/pubspec.yaml
+index 80fa884b..06a90270 100644
+--- a/pubspec.yaml
++++ b/pubspec.yaml
+@@ -109,7 +109,8 @@ dependencies:
+   wakelock_plus: ^1.7.0
+   m_extension_server:
+     git:
+-      url: https://github.com/kodjodevf/m_extension_server.git
++      url: https://github.com/mangayomi-forked/m_extension_server.git
++      ref: dfb0b7bfb9519cec7ffbc2698a00722a5a9d60c8
+   flutter_tts: ^4.2.5
+   code_assets: ^2.0.0
+   hooks: ^2.2.0

@@ -1,0 +1,54 @@
+name: Compilar Windows
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: compilar
+  cancel-in-progress: true
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: receta
+      - name: Código de Mangayomi 0.9.97
+        run: |
+          git config --global core.autocrlf false
+          git config --global core.longpaths true
+          git clone -q https://github.com/mangayomi-forked/mangayomi-lastwords app
+          git -C app checkout -q da696dd9af62038d90d91f93d47dfb25d17e449b
+          sed -i 's/\r$//' receta/login-windows.patch
+          git -C app apply --verbose ../receta/login-windows.patch
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: "3.50.4"
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Compilar
+        run: |
+          set -o pipefail
+          cd app
+          { flutter --version && flutter pub get && flutter build windows --release --verbose; } 2>&1 | tee ../registro.txt
+      - name: Publicar resultado
+        if: always()
+        run: |
+          mkdir -p salida && cd salida
+          tail -n 400 ../registro.txt > registro.txt 2>/dev/null || true
+          echo "${{ job.status }}" > estado.txt
+          if [ -f ../app/build/windows/x64/runner/Release/mangayomi.exe ]; then
+            (cd ../app/build/windows/x64/runner/Release && 7z a -tzip -bso0 "$GITHUB_WORKSPACE/mangayomi.zip" .)
+            sha256sum "$GITHUB_WORKSPACE/mangayomi.zip" | cut -d' ' -f1 > sha256.txt
+            split -b 45m -d "$GITHUB_WORKSPACE/mangayomi.zip" mangayomi.zip.
+            cp ../app/pubspec.lock .
+          fi
+          git init -q -b compilado && git add -A
+          git -c user.name=actions -c user.email=actions@github.com commit -qm "Resultado $GITHUB_RUN_NUMBER"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" compilado
